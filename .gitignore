@@ -1,0 +1,6 @@
+creds.json
+rugged-reality-494915-s9-214d8f413c62.json
+*.json
+__pycache__/
+*.pyc
+.env
